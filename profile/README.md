@@ -2,6 +2,8 @@
 
 This page shows a collection of Electronics Engineering projects developed at [The University of Edinburgh](https://www.ed.ac.uk/), Scotland, UK. For further information, please contact [Dr Danial Chitnis](https://www.eng.ed.ac.uk/about/people/dr-danial-chitnis)
 
+For publications, please visit [papers.eelab.dev](https://papers.eelab.dev)
+
 <!--
 
 **Here are some ideas to get you started:**
